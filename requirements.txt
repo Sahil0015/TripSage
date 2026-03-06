@@ -1,0 +1,8 @@
+agno
+groq
+fastmcp
+mcp
+streamlit
+python-dotenv
+requests
+ddgs
